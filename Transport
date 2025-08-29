@@ -1,0 +1,7 @@
+cd transport-server
+git init
+git add .
+git commit -m "Serveur de résolution Google Maps"
+git remote add origin https://github.com/sam21juliette-lgtm/transport-server.git
+git branch -M main
+git push -u origin main
